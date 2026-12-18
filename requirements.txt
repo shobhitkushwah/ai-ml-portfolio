@@ -1,0 +1,2 @@
+# Pure Python 3 standard library — no external packages required!
+# Requires Python 3.10+

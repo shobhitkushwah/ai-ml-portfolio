@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shobhit Singh Kushwah — AI/ML &amp; Python Developer</title>
+  <meta name="description" content="Portfolio of Shobhit Singh Kushwah — B.Tech AI/ML student at IIST Indore building practical systems with Python, PyTorch, scikit-learn, FastAPI, and Streamlit." />
+  <meta name="author" content="Shobhit Singh Kushwah" />
+
+  <meta property="og:title" content="Shobhit Singh Kushwah — AI/ML &amp; Python Developer" />
+  <meta property="og:description" content="B.Tech AI/ML student building practical ML, Computer Vision, and FastAPI systems." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient grid backdrop -->
+  <div class="page-backdrop" aria-hidden="true"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Shobhit Kushwah Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
+            <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+          </svg>
+        </span>
+        <span class="brand-name">Shobhit Kushwah</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-nav-outline">Contact Me</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            Building Intelligent &amp; Practical ML Solutions.
+          </h1>
+          <p class="hero-subtitle">
+            Hi, I'm Shobhit, a B.Tech AI/ML student at IIST Indore specializing in Python, PyTorch, FastAPI, and Computer Vision applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Works</a>
+            <button type="button" class="btn btn-outline" id="openResumeBtn">Read My Resume</button>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Links">
+            <a href="https://github.com/shobhitkushwah" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.6-.01 2.9-.01 3.29 0 .32.22.7.83.58C20.57 22.3 24 17.8 24 12.5 24 5.87 18.63.5 12 .5Z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+              </svg>
+            </a>
+            <a href="mailto:shobhitkushwah12345@gmail.com" aria-label="Email" title="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual: Layered Code & ML Inference Architecture -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="arch-stage">
+            <svg class="arch-wires" viewBox="0 0 460 320" fill="none">
+              <path d="M125 84 C170 84, 175 152, 200 158" stroke="url(#wireCyan)" stroke-width="1.5" stroke-dasharray="4 4" />
+              <path d="M325 76 C290 76, 285 135, 255 152" stroke="url(#wireCyan)" stroke-width="1.5" />
+              <path d="M230 198 L230 236 L142 236" stroke="url(#wireCyan)" stroke-width="1.5" />
+              <path d="M250 198 C280 220, 290 238, 315 244" stroke="url(#wireCyan)" stroke-width="1.5" stroke-dasharray="4 4" />
+              <defs>
+                <linearGradient id="wireCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
+                  <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.2" />
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Window 1: FastAPI Inference -->
+            <div class="code-win code-win-tl">
+              <div class="win-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="win-file">verify_api.py</span>
+              </div>
+              <pre><code><span class="kw">@app.post</span>(<span class="str">"/verify"</span>)
+<span class="kw">async def</span> <span class="fn">check_med</span>(img):
+  feat = <span class="fn">extract</span>(img)
+  <span class="kw">return</span> model.<span class="fn">predict</span>(feat)</code></pre>
+            </div>
+
+            <!-- Window 2: PyTorch Model -->
+            <div class="code-win code-win-tr">
+              <div class="win-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="win-file">pipeline.py</span>
+              </div>
+              <pre><code><span class="kw">with</span> torch.<span class="fn">no_grad</span>():
+  logits = net(batch)
+  score = logits.<span class="fn">softmax</span>(<span class="num">-1</span>)
+<span class="cm"># 98.4% composition match</span></code></pre>
+            </div>
+
+            <!-- Center Isometric Compute Stack -->
+            <div class="core-cluster">
+              <div class="cluster-plate">
+                <div class="cluster-nodes">
+                  <div class="node-cube"><span>PyTorch</span></div>
+                  <div class="node-cube active"><span>FastAPI</span></div>
+                  <div class="node-cube"><span>MySQL</span></div>
+                </div>
+                <div class="cluster-caption">Inference &amp; Data Pipeline</div>
+              </div>
+            </div>
+
+            <!-- Bottom Left API Pill -->
+            <div class="api-badge-card">
+              <span class="status-dot"></span>
+              <span>REST API</span>
+              <span class="muted">200 OK</span>
+            </div>
+
+            <!-- Window 3: Streamlit / Evaluation -->
+            <div class="code-win code-win-br">
+              <div class="win-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="win-file">metrics.json</span>
+              </div>
+              <pre><code>{
+  <span class="str">"framework"</span>: <span class="str">"scikit-learn"</span>,
+  <span class="str">"ui"</span>: <span class="str">"Streamlit"</span>,
+  <span class="str">"status"</span>: <span class="str">"ready"</span>
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SELECTED PROJECTS ========== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-preview preview-teal">
+              <div class="mock-window">
+                <div class="mock-header">
+                  <div class="mock-dots"><span></span><span></span><span></span></div>
+                  <div class="mock-url">medverify.app/inspect</div>
+                </div>
+                <div class="mock-body">
+                  <div class="mock-sidebar">
+                    <span class="mock-nav-item active">Verify</span>
+                    <span class="mock-nav-item">Catalog</span>
+                    <span class="mock-nav-item">History</span>
+                  </div>
+                  <div class="mock-main">
+                    <div class="mock-row-head">
+                      <span>Composition Verification</span>
+                      <span class="mock-pill green">Verified</span>
+                    </div>
+                    <div class="mock-item">
+                      <div>
+                        <strong>Paracetamol 500mg</strong>
+                        <small>Name + Composition + Image</small>
+                      </div>
+                      <span class="mock-score">98.4%</span>
+                    </div>
+                    <div class="mock-item">
+                      <div>
+                        <strong>Amoxicillin Generic</strong>
+                        <small>Salt match &amp; packaging check</small>
+                      </div>
+                      <span class="mock-score">95.1%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <h3>Generic Medicine Verification</h3>
+              <p class="project-desc">Verifies generic medicines across name, chemical composition, and packaging image checks.</p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tag tag-blue">Python</span>
+                  <span class="tag tag-green">FastAPI</span>
+                  <span class="tag tag-slate">Computer Vision</span>
+                </div>
+                <a href="https://github.com/shobhitkushwah" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Project <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-preview preview-indigo">
+              <div class="mock-window mock-dark">
+                <div class="mock-header">
+                  <div class="mock-dots"><span></span><span></span><span></span></div>
+                  <div class="mock-url">fleet-admin/overview</div>
+                </div>
+                <div class="mock-body">
+                  <div class="mock-sidebar">
+                    <span class="mock-nav-item active">Inventory</span>
+                    <span class="mock-nav-item">Bookings</span>
+                    <span class="mock-nav-item">Records</span>
+                  </div>
+                  <div class="mock-main">
+                    <div class="mock-stats">
+                      <div class="mock-stat"><small>Vehicles</small><strong>48</strong></div>
+                      <div class="mock-stat"><small>Available</small><strong>34</strong></div>
+                      <div class="mock-stat"><small>Active</small><strong>14</strong></div>
+                    </div>
+                    <div class="mock-chart" aria-hidden="true">
+                      <svg viewBox="0 0 220 56" fill="none">
+                        <path d="M4 44 C36 38, 56 18, 86 24 C116 30, 140 12, 172 16 C192 18, 206 10, 216 6" stroke="#38bdf8" stroke-width="2" />
+                        <path d="M4 44 C36 38, 56 18, 86 24 C116 30, 140 12, 172 16 C192 18, 206 10, 216 6 L216 54 L4 54 Z" fill="url(#chartFill)" />
+                        <defs>
+                          <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+                            <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+                          </linearGradient>
+                        </defs>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <h3>Car Management System</h3>
+              <p class="project-desc">Web application for tracking vehicle inventory, availability, and fleet records.</p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tag tag-blue">Python</span>
+                  <span class="tag tag-amber">MySQL</span>
+                  <span class="tag tag-slate">Web App</span>
+                </div>
+                <a href="https://github.com/shobhitkushwah" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Project <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 (Wide balanced card) -->
+          <article class="project-card project-card-wide">
+            <div class="project-preview preview-slate">
+              <div class="mock-window">
+                <div class="mock-header">
+                  <div class="mock-dots"><span></span><span></span><span></span></div>
+                  <div class="mock-url">library-portal/catalog</div>
+                </div>
+                <div class="mock-body">
+                  <div class="mock-sidebar">
+                    <span class="mock-nav-item active">Books</span>
+                    <span class="mock-nav-item">Members</span>
+                    <span class="mock-nav-item">Issued</span>
+                  </div>
+                  <div class="mock-main">
+                    <div class="mock-item">
+                      <div>
+                        <strong>Deep Learning with PyTorch</strong>
+                        <small>ISBN 978-1617295263</small>
+                      </div>
+                      <span class="mock-pill green">Available</span>
+                    </div>
+                    <div class="mock-item">
+                      <div>
+                        <strong>Introduction to Algorithms</strong>
+                        <small>Borrower: Student #204</small>
+                      </div>
+                      <span class="mock-pill blue">Issued</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <h3>Library Management System</h3>
+              <p class="project-desc">Web application built to manage book catalogs, member accounts, and issue/return workflows with structured relational storage.</p>
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tag tag-blue">Python</span>
+                  <span class="tag tag-amber">MySQL</span>
+                  <span class="tag tag-slate">Web App</span>
+                </div>
+                <a href="https://github.com/shobhitkushwah" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Project <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERTISE / TECH STACK ========== -->
+    <section class="section" id="skills">
+      <div class="container expertise-layout">
+        <div class="expertise-intro">
+          <h2>Expertise</h2>
+          <p class="expertise-sub">Tech Stack</p>
+          <p class="expertise-desc">
+            Tools and libraries I use across machine learning workflows, backend APIs, data analysis, and algorithmic problem solving.
+          </p>
+        </div>
+
+        <div class="stack-grid" role="list" aria-label="Technical Skills">
+          <div class="stack-tile" role="listitem" title="Python">
+            <div class="stack-icon py">Py</div>
+            <span>Python</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="C++">
+            <div class="stack-icon cpp">C++</div>
+            <span>C++</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="SQL / MySQL">
+            <div class="stack-icon sql">SQL</div>
+            <span>MySQL</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="PyTorch">
+            <div class="stack-icon pt">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2a9 9 0 1 0 9 9" /><circle cx="17" cy="7" r="2" fill="currentColor" />
+              </svg>
+            </div>
+            <span>PyTorch</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="scikit-learn">
+            <div class="stack-icon sk">sk</div>
+            <span>scikit-learn</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="NumPy">
+            <div class="stack-icon np">Np</div>
+            <span>NumPy</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="pandas">
+            <div class="stack-icon pd">pd</div>
+            <span>pandas</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="seaborn">
+            <div class="stack-icon sb">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3v18h18" /><path d="M7 15l4-5 4 3 4-6" />
+              </svg>
+            </div>
+            <span>seaborn</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="FastAPI">
+            <div class="stack-icon fa">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2 4 14h7l-1 8 10-12h-7l0-8z" />
+              </svg>
+            </div>
+            <span>FastAPI</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="Streamlit">
+            <div class="stack-icon st">St</div>
+            <span>Streamlit</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="Git & GitHub">
+            <div class="stack-icon git">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="6" cy="6" r="2.5" /><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="12" r="2.5" />
+                <path d="M6 8.5v7M8.5 6.5c4 0 7 2 7 5.5" />
+              </svg>
+            </div>
+            <span>Git / GitHub</span>
+          </div>
+          <div class="stack-tile" role="listitem" title="Data Structures & Algorithms">
+            <div class="stack-icon dsa">{ }</div>
+            <span>DSA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT & EXPERIENCE ========== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-block">
+          <div class="section-head">
+            <h2>About</h2>
+          </div>
+          <p class="about-lead">
+            I'm an AI &amp; Machine Learning undergraduate at the Indore Institute of Science and Technology (IIST), Indore, graduating in 2028.
+          </p>
+          <p class="about-body">
+            With a foundation in Python, C++, and Data Structures &amp; Algorithms, I focus on training ML models with scikit-learn and PyTorch and shipping usable interfaces with FastAPI and Streamlit. I'm currently training in AI/ML at Mindcoders and looking for internship or entry-level opportunities in GenAI, MLOps, or Computer Vision.
+          </p>
+
+          <dl class="fact-strip">
+            <div>
+              <dt>Location</dt>
+              <dd>Indore, MP</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>B.Tech AI/ML</dd>
+            </div>
+            <div>
+              <dt>CGPA</dt>
+              <dd>7.8 / 10</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="experience-block" id="experience">
+          <div class="section-head">
+            <h2>Experience &amp; Education</h2>
+          </div>
+
+          <div class="ledger">
+            <div class="ledger-row">
+              <div class="ledger-date">Ongoing</div>
+              <div class="ledger-detail">
+                <h3>AI/ML Training</h3>
+                <p class="ledger-org">Mindcoders</p>
+                <p class="ledger-note">Practical training focused on ML pipelines, GenAI, MLOps, and Computer Vision.</p>
+              </div>
+            </div>
+
+            <div class="ledger-row">
+              <div class="ledger-date">2024 – 2028</div>
+              <div class="ledger-detail">
+                <h3>B.Tech, Artificial Intelligence &amp; Machine Learning</h3>
+                <p class="ledger-org">Indore Institute of Science and Technology (IIST), Indore</p>
+                <p class="ledger-note">CGPA: 7.8 / 10</p>
+              </div>
+            </div>
+
+            <div class="ledger-row">
+              <div class="ledger-date">2024</div>
+              <div class="ledger-detail">
+                <h3>Higher Secondary (Class XII), PCM</h3>
+                <p class="ledger-org">Indore, Madhya Pradesh</p>
+                <p class="ledger-note">Percentage: 76%</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="certs-strip">
+            <h3 class="certs-heading">Certifications</h3>
+            <div class="certs-grid">
+              <div class="cert-item">
+                <span class="cert-title">Data Visualization</span>
+                <span class="cert-issuer">Tata</span>
+              </div>
+              <div class="cert-item">
+                <span class="cert-title">C++ and Data Structures &amp; Algorithms</span>
+                <span class="cert-issuer">Universal Informatics</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <div class="container contact-panel">
+        <div class="contact-copy">
+          <span class="availability-pill">
+            <span class="availability-dot" aria-hidden="true"></span>
+            Open to AI/ML Internships &amp; Roles
+          </span>
+          <h2>Get in Touch</h2>
+          <p>
+            Hiring for GenAI, MLOps, Computer Vision, or Python backend? Send your role details below and they'll go straight to my Gmail inbox.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:shobhitkushwah12345@gmail.com">shobhitkushwah12345@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+918349411322">+91-8349411322</a>
+            </li>
+            <li>
+              <span class="contact-label">Location</span>
+              <span>Indore, Madhya Pradesh</span>
+            </li>
+            <li>
+              <span class="contact-label">Profiles</span>
+              <span class="inline-links">
+                <a href="https://github.com/shobhitkushwah" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <span aria-hidden="true">/</span>
+                <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="intent-switch" role="group" aria-label="Inquiry type">
+            <button type="button" class="intent-btn active" data-intent="hire">Hire / Interview</button>
+            <button type="button" class="intent-btn" data-intent="general">Project / General</button>
+          </div>
+          <input type="hidden" id="inquiryType" name="inquiryType" value="Hire / Interview" />
+          <input type="text" name="_honey" id="honeypot" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <div class="field-pair">
+            <div class="field-row">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Priya Sharma" required />
+            </div>
+            <div class="field-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="hr@company.com" required />
+            </div>
+          </div>
+
+          <div class="field-pair" id="hrFields">
+            <div class="field-row">
+              <label for="company">Company / Organization</label>
+              <input type="text" id="company" name="company" placeholder="Acme AI Labs" />
+            </div>
+            <div class="field-row">
+              <label for="role">Role / Position</label>
+              <input type="text" id="role" name="role" placeholder="AI/ML Intern, Python Dev" />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label for="message" id="messageLabel">Role Details / Interview Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share role details, job link, stipend/CTC, or preferred interview time..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+          </div>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Shobhit Singh Kushwah</p>
+      <div class="footer-links">
+        <a href="https://github.com/shobhitkushwah" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:shobhitkushwah12345@gmail.com">Email</a>
+        <a href="/admin">Inbox</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== RESUME MODAL ========== -->
+  <div class="modal-overlay" id="resumeModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <div class="modal-head">
+        <h2 id="resumeModalTitle">Resume — Shobhit Singh Kushwah</h2>
+        <div class="modal-actions">
+          <button type="button" class="btn-small" id="printResumeBtn">Print / Save PDF</button>
+          <button type="button" class="modal-close" id="closeResumeBtn" aria-label="Close resume">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="resume-header">
+          <div>
+            <h3>Shobhit Singh Kushwah</h3>
+            <p>Indore, Madhya Pradesh · +91-8349411322 · shobhitkushwah12345@gmail.com</p>
+          </div>
+          <div class="resume-links">
+            <a href="https://github.com/shobhitkushwah" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h4>Career Objective</h4>
+          <p>
+            B.Tech AI/ML student at IIST Indore (batch of 2028) with a Python and C++ foundation and hands-on practice in scikit-learn and PyTorch, building apps with FastAPI and Streamlit. Currently training in AI/ML at Mindcoders. Seeking an entry-level or internship role in GenAI, MLOps, or Computer Vision.
+          </p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Education</h4>
+          <ul>
+            <li><strong>B.Tech, Artificial Intelligence &amp; Machine Learning</strong> (2024 – 2028) — IIST, Indore · CGPA: 7.8 / 10</li>
+            <li><strong>Higher Secondary (Class XII), PCM</strong> (2024) — 76%</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>Technical Skills</h4>
+          <ul>
+            <li><strong>Languages:</strong> Python, C++, SQL (MySQL)</li>
+            <li><strong>ML / DL:</strong> scikit-learn, PyTorch, NumPy</li>
+            <li><strong>Data &amp; Visualization:</strong> pandas, seaborn</li>
+            <li><strong>Deployment &amp; Apps:</strong> FastAPI, Streamlit</li>
+            <li><strong>Tools &amp; Core:</strong> Git, GitHub, Data Structures &amp; Algorithms</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>Projects</h4>
+          <ul>
+            <li><strong>Generic Medicine Verification:</strong> System verifying generic medicines by name, composition, and image checks.</li>
+            <li><strong>Car Management System:</strong> Web application for car and fleet management.</li>
+            <li><strong>Library Management System:</strong> Web application for library catalog and borrowing management.</li>
+          </ul>
+        </div>
+
+        <div class="resume-section">
+          <h4>Training &amp; Certifications</h4>
+          <ul>
+            <li><strong>AI/ML Training</strong> — Mindcoders (Ongoing)</li>
+            <li><strong>Data Visualization</strong> — Tata</li>
+            <li><strong>C++ and Data Structures &amp; Algorithms</strong> — Universal Informatics</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

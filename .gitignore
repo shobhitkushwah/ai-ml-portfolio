@@ -1,0 +1,4 @@
+.env
+inquiries.db
+__pycache__/
+*.pyc
